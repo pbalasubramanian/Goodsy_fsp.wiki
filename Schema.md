@@ -33,6 +33,7 @@
 | `title`           | string    | not null, indexed | 
 | `description`     | text      | not null                  | 
 | `price`           | float     | not null                  |
+| `quantity`        | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
