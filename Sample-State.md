@@ -38,6 +38,7 @@
             title: "Silver Glitter Dangle Earrings",
             description: "Beautiful earrings, Length: 3", Handmade item, Made to order",
             price: 9.00,
+            quantity: 10,
             imageUrl: "silver_earrings.jpg"
          },
          2: {
@@ -47,6 +48,7 @@
             title: "Printed Alphabet Wood Tracing Board",
             description: "Handmade item, Made to order, Available in Maple, Tried and True Wood Finish",
             price: 30.00,
+            quantity: 5,
             imageUrl: "printed_alphabet_wood.jpg"
          },
          3: {
@@ -56,6 +58,7 @@
             title: "Mediterranean Coral Bracelet"
             description: Handmade item, Made to order, Sardinian red coral, Gold Filled, Sterling Silver, Bracelet width: 4 Millimeters,
             price: 27.00,
+            quantity: 1,
             imageUrl: "beaded_coral_bracelet.jpg"
          }
          4: {
@@ -65,6 +68,7 @@
             title: "Men's Nature T-shirt",
             description: Made to order, In The Pines T-shirt Men's Graphic tee, very soft and hand printed with eco-friendly ink",
             price: 18.00,
+            quantity: 10,
             imageUrl: "nature_tshirt.jpg"
          }
          5: {
@@ -74,6 +78,7 @@
             title: "Custom Pet Portrait",
             description: "Handmade item. watercolor on watercolor paper. Height: 8 Inches, Width: 10 Inches.",
             price: 32.00,
+            quantity: 25,
             imageUrl: "custom_pet_portrait.jpg"
          }
          6: {
@@ -83,6 +88,7 @@
             title: "Handmade bunny rabbit",
             description: "Small handmade bunny rabbit. Perfect addition to your toddlers Easter basket. Washable cotton fabric.",
             price: 25.00,
+            quantity: 10,
             imageUrl: "handmade_bunny_rabbit"
          }
       },
