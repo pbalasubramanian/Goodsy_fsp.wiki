@@ -75,7 +75,6 @@
 | `cart_id`         | integer   | not null, foreign key     |
 | `product_id`      | integer   | not null, foreign key     |
 | `quantity`        | integer   | not null                  |
-| `total_price`     | float     | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
