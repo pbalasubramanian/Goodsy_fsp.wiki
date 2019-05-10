@@ -1,4 +1,5 @@
 Welcome to the Goodsy wiki!
+It is an Etsy clone.
 
 [Goodsy Live](https://goodsy.herokuapp.com/)
 
